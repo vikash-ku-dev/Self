@@ -1,0 +1,40 @@
+GENERAL COLLEGE INFORMATION
+=========================================================
+
+College Name: Unknown college
+
+Established: 2000
+
+Affiliated University:
+abc University 
+
+Approval:
+Approved by AICTE
+
+Campus Area:
+35 Acres
+
+College Timing:
+Monday to Friday
+9:20 AM to 5:00 PM
+
+Office Timing:
+Monday to Saturday
+9:00 AM to 5:00 PM
+
+Library Timing:
+- Main Library for Book borrow
+  Monday to Saturday
+  8:00 AM to 5:00 PM
+- For Study
+  All Day
+  24 X 7  
+
+Emergency Contact:
++91-1234567890
+
+Official Email:
+unknown@abcinstitute.edu
+
+Official Website:
+www.unknowncollege.edu

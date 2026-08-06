@@ -18,15 +18,16 @@
 ### Step 2:
 > Open Terminal And run Command 
 
-```
- pip install uv 
-```
-```
-uv venv Ragenv
-```
-```
-Ragenv\Scripts\activate
-```
-```
-uv pip install -r Requirements.txt
-```
+
+1. ```
+   pip install uv 
+   ```
+1. ```
+   uv venv Ragenv
+   ```
+3.  ```
+    Ragenv\Scripts\activate
+    ```
+4. ```
+    uv pip install -r Requirements.txt
+    ```
